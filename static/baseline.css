@@ -1,13 +1,19 @@
 /* Deliberately plain CSS, served unchanged for browsers without modern CSS or JS.
    Keep content in document order; no Grid, variables, layers or feature queries. */
 @font-face {
-	font-family: 'Manrope Static';
+	font-family: 'Bini Static';
 	font-style: normal;
 	font-weight: 400;
-	src: url('/fonts/manrope-latin-400.woff') format('woff');
+	src: url('/fonts/bini-regular-400.woff') format('woff');
+}
+@font-face {
+	font-family: 'Bini Static';
+	font-style: italic;
+	font-weight: 400;
+	src: url('/fonts/bini-italic-400.woff') format('woff');
 }
 html {
-	font-family: 'Manrope Static', 'Helvetica Neue', Arial, sans-serif;
+	font-family: 'Bini Static', 'Helvetica Neue', Arial, sans-serif;
 	color: #f3f2e9;
 	background: #292a28;
 }

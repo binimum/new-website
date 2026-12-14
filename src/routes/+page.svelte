@@ -121,7 +121,7 @@
 	/>
 	<link
 		rel="preload"
-		href="/fonts/manrope-latin-variable.woff2"
+		href="/fonts/bini-regular.woff2"
 		as="font"
 		type="font/woff2"
 		crossorigin="anonymous"
